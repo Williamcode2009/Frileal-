@@ -67,12 +67,27 @@ El sitio usa rutas relativas: la carpeta `dist/` funciona en cualquier hosting e
 
 # Taquería El Rincón Chiapaneco (página aparte)
 
-Página de presentación y menú en `public/rincon-chiapaneco/index.html` (HTML, CSS y JS en un solo
-archivo, sin dependencias). Al publicar el sitio queda en `…/rincon-chiapaneco/`.
+Página de presentación y menú en `public/rincon-chiapaneco/`. Es estática y autosuficiente
+(HTML + GSAP y fuentes incluidos en la carpeta, sin servicios externos salvo el mapa).
 
-- **Fotos de productos sin fondo**: `python3 scripts/recortar-taqueria.py` (necesita `pip install rembg pillow`)
-  toma las fotos de `fotos-originales/rincon-chiapaneco/` y genera `public/rincon-chiapaneco/img/`.
-- **Platillos sin foto**: las tarjetas con `data-foto-pendiente="…"` (sopes, mestizas, tacos de maíz,
-  tacos de harina, tortas especiales, burritos, nachos, huaraches). Cambia el `<div class="slot">` por
-  `<img src="img/NOMBRE.webp" alt="…">` y añade `is-motion` al `<article>` para que flote.
-- **Teléfono**: confirmar el número (el menú impreso dice 98 89 57 45 41; Google dice 988 957 5611).
+**Dirección pública:** <https://williamcode2009.github.io/Frileal-/rincon-chiapaneco/>
+
+Recorrido al deslizar (cada sección cambia el color del fondo y el formato):
+
+1. Portada: carne en la plancha, papel picado, espátula y pinzas, queka y tortas en 3D.
+2. La plancha (rojo chile): trompo girando, cuchillo que rebana, pasos.
+3. Antojitos (mostrador de madera y talavera): las tarjetas avanzan de lado.
+4. Tacos (pizarrón verde): precios escritos con gis, molcajete y limones.
+5. Tortas y más (rosa mexicano): filas que llegan en 3D.
+6. Reseñas (amarillo Izamal): el 4.4 cuenta y las estrellas saltan.
+7. El puesto (noche azul): focos y polaroids.
+8. Información (azulejos de talavera) y pie con botones para compartir.
+
+- **Imágenes para redes**: `img/compartir.jpg` (1200×630, la vista previa del enlace) e
+  `img/historia.jpg` (1080×1920, para estados e historias).
+- **Fotos sin fondo**: `python3 scripts/recortar-taqueria.py` (necesita `pip install rembg pillow`).
+- **Platillos sin foto**: busca `data-foto-pendiente` en `index.html` (sopes, mestizas, tacos de
+  maíz, tacos de harina, tortas especiales, burritos, nachos, huaraches).
+- **Teléfono**: confirmar (el menú impreso dice 98 89 57 45 41; Google dice 988 957 5611).
+- **Dominio propio**: si la publicas en otra dirección, cambia `og:url`, `og:image`, `twitter:image`
+  y `canonical` en `index.html`.
