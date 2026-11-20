@@ -62,3 +62,17 @@ El sitio usa rutas relativas: la carpeta `dist/` funciona en cualquier hosting e
 
 **Sin cuenta de Git**: ejecuta `npm run build` y arrastra la carpeta `dist/` a
 <https://app.netlify.com/drop>.
+
+---
+
+# Taquería El Rincón Chiapaneco (página aparte)
+
+Página de presentación y menú en `public/rincon-chiapaneco/index.html` (HTML, CSS y JS en un solo
+archivo, sin dependencias). Al publicar el sitio queda en `…/rincon-chiapaneco/`.
+
+- **Fotos de productos sin fondo**: `python3 scripts/recortar-taqueria.py` (necesita `pip install rembg pillow`)
+  toma las fotos de `fotos-originales/rincon-chiapaneco/` y genera `public/rincon-chiapaneco/img/`.
+- **Platillos sin foto**: las tarjetas con `data-foto-pendiente="…"` (sopes, mestizas, tacos de maíz,
+  tacos de harina, tortas especiales, burritos, nachos, huaraches). Cambia el `<div class="slot">` por
+  `<img src="img/NOMBRE.webp" alt="…">` y añade `is-motion` al `<article>` para que flote.
+- **Teléfono**: confirmar el número (el menú impreso dice 98 89 57 45 41; Google dice 988 957 5611).
